@@ -1,0 +1,1811 @@
+[
+  {
+    "_id": "73bc0f34-0811-4fed-b257-4758707968a7",
+    "name": "Suite at Nice 3",
+    "type": "Suite",
+    "price": 424,
+    "description": "Experience ultimate luxury at our Nice location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Balcony",
+      "WiFi",
+      "Kitchen",
+      "Pool",
+      "Breakfast"
+    ],
+    "images": [
+      "/images/luxury_bar.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "France",
+    "city": "Nice",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:00.903Z",
+    "updatedAt": "2026-02-01T12:58:59.516Z",
+    "rating": 5,
+    "reviews": 50
+  },
+  {
+    "_id": "342f27a6-75d3-40da-adcb-099e946808ce",
+    "name": "Single at Lyon 4",
+    "type": "Single",
+    "price": 162,
+    "description": "Experience ultimate luxury at our Lyon location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Balcony",
+      "Bar",
+      "AC",
+      "Pool",
+      "WiFi"
+    ],
+    "images": [
+      "/images/luxury_restaurant.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 1,
+    "location": "France",
+    "city": "Lyon",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:00.924Z",
+    "updatedAt": "2026-02-01T12:58:59.534Z",
+    "rating": 4,
+    "reviews": 5
+  },
+  {
+    "_id": "5b3194de-dd31-4ec1-b945-a7f1d29a3fd0",
+    "name": "Penthouse at Lyon 5",
+    "type": "Penthouse",
+    "price": 251,
+    "description": "Experience ultimate luxury at our Lyon location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Gym",
+      "Pool",
+      "AC",
+      "Ocean View",
+      "WiFi"
+    ],
+    "images": [
+      "/images/luxury_spa.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "France",
+    "city": "Lyon",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:00.945Z",
+    "updatedAt": "2026-02-01T12:58:59.551Z",
+    "rating": 3.6,
+    "reviews": 47
+  },
+  {
+    "_id": "252d748c-e83a-4881-a80c-ec805e5626ba",
+    "name": "Penthouse at Nice 6",
+    "type": "Penthouse",
+    "price": 575,
+    "description": "Experience ultimate luxury at our Nice location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Spa",
+      "Kitchen",
+      "WiFi",
+      "Breakfast",
+      "AC"
+    ],
+    "images": [
+      "/images/luxury_gym.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "France",
+    "city": "Nice",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:00.970Z",
+    "updatedAt": "2026-02-01T12:58:59.570Z",
+    "rating": 3.9,
+    "reviews": 30
+  },
+  {
+    "_id": "074c00f2-2bc5-440d-a5b8-36fcc9aaaa00",
+    "name": "Suite at Venice 1",
+    "type": "Suite",
+    "price": 157,
+    "description": "Experience ultimate luxury at our Venice location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Bar",
+      "Ocean View",
+      "Cinema",
+      "Parking",
+      "Gym"
+    ],
+    "images": [
+      "/images/luxury_italy.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Italy",
+    "city": "Venice",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.037Z",
+    "updatedAt": "2026-02-01T12:58:59.586Z",
+    "rating": 4.3,
+    "reviews": 32
+  },
+  {
+    "_id": "55f14ab4-6f06-4e50-ab61-c10e7b7aebd5",
+    "name": "Deluxe at Venice 2",
+    "type": "Deluxe",
+    "price": 525,
+    "description": "Experience ultimate luxury at our Venice location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Balcony",
+      "WiFi",
+      "Breakfast",
+      "Ocean View",
+      "Parking"
+    ],
+    "images": [
+      "/images/luxury_interior.png",
+      "/images/luxury_italy.png"
+    ],
+    "maxGuests": 6,
+    "location": "Italy",
+    "city": "Venice",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.194Z",
+    "updatedAt": "2026-02-01T12:58:59.608Z",
+    "rating": 4.3,
+    "reviews": 25
+  },
+  {
+    "_id": "850b1e98-bd95-488b-ae23-4d0aed6be34c",
+    "name": "Double at Florence 3",
+    "type": "Double",
+    "price": 244,
+    "description": "Experience ultimate luxury at our Florence location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Spa",
+      "Ocean View",
+      "AC",
+      "Pool",
+      "Balcony"
+    ],
+    "images": [
+      "/images/luxury_bar.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 2,
+    "location": "Italy",
+    "city": "Florence",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.257Z",
+    "updatedAt": "2026-02-01T12:58:59.629Z",
+    "rating": 4.4,
+    "reviews": 26
+  },
+  {
+    "_id": "66edbba1-ba9e-4079-87c8-d41667f28719",
+    "name": "Deluxe at Florence 4",
+    "type": "Deluxe",
+    "price": 376,
+    "description": "Experience ultimate luxury at our Florence location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "WiFi",
+      "Balcony",
+      "Pool",
+      "Kitchen",
+      "Bar"
+    ],
+    "images": [
+      "/images/luxury_restaurant.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Italy",
+    "city": "Florence",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.315Z",
+    "updatedAt": "2026-02-01T12:58:59.651Z",
+    "rating": 4,
+    "reviews": 13
+  },
+  {
+    "_id": "46571a65-5dcf-4ddf-ab17-6548887099c0",
+    "name": "Penthouse at Venice 5",
+    "type": "Penthouse",
+    "price": 509,
+    "description": "Experience ultimate luxury at our Venice location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Ocean View",
+      "Cinema",
+      "Breakfast",
+      "Bar",
+      "AC"
+    ],
+    "images": [
+      "/images/luxury_spa.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Italy",
+    "city": "Venice",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.338Z",
+    "updatedAt": "2026-02-01T12:58:59.680Z",
+    "rating": 4.4,
+    "reviews": 45
+  },
+  {
+    "_id": "6f999bba-2f80-40bd-a6ec-ef41050355e9",
+    "name": "Suite at Venice 6",
+    "type": "Suite",
+    "price": 320,
+    "description": "Experience ultimate luxury at our Venice location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "WiFi",
+      "AC",
+      "Bar",
+      "Pool",
+      "Kitchen"
+    ],
+    "images": [
+      "/images/luxury_gym.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Italy",
+    "city": "Venice",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.360Z",
+    "updatedAt": "2026-02-01T12:58:59.710Z",
+    "rating": 4.6,
+    "reviews": 24
+  },
+  {
+    "_id": "e7520be9-bba0-4f9a-adcc-21dc0f5db50a",
+    "name": "Single at Osaka 1",
+    "type": "Single",
+    "price": 276,
+    "description": "Experience ultimate luxury at our Osaka location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Gym",
+      "Cinema",
+      "Bar",
+      "Breakfast",
+      "AC"
+    ],
+    "images": [
+      "/images/luxury_japan.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 1,
+    "location": "Japan",
+    "city": "Osaka",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.387Z",
+    "updatedAt": "2026-02-01T12:58:59.738Z",
+    "rating": 4.1,
+    "reviews": 49
+  },
+  {
+    "_id": "d12276bd-f8fe-4ed3-9526-ac81ad912554",
+    "name": "Suite at Kyoto 2",
+    "type": "Suite",
+    "price": 409,
+    "description": "Experience ultimate luxury at our Kyoto location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Kitchen",
+      "Bar",
+      "Breakfast",
+      "AC",
+      "WiFi"
+    ],
+    "images": [
+      "/images/luxury_interior.png",
+      "/images/luxury_japan.png"
+    ],
+    "maxGuests": 6,
+    "location": "Japan",
+    "city": "Kyoto",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.429Z",
+    "updatedAt": "2026-02-01T12:58:59.764Z",
+    "rating": 4.9,
+    "reviews": 51
+  },
+  {
+    "_id": "8abc8bfd-6b31-416f-a4ca-4637a7fb9cc6",
+    "name": "Single at Osaka 3",
+    "type": "Single",
+    "price": 429,
+    "description": "Experience ultimate luxury at our Osaka location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "WiFi",
+      "Pool",
+      "Bar",
+      "Spa",
+      "Cinema"
+    ],
+    "images": [
+      "/images/luxury_bar.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 1,
+    "location": "Japan",
+    "city": "Osaka",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.506Z",
+    "updatedAt": "2026-02-01T12:58:59.784Z",
+    "rating": 4.8,
+    "reviews": 9
+  },
+  {
+    "_id": "34aa1c2b-eefa-4fe6-845c-d07539d946da",
+    "name": "Suite at Tokyo 4",
+    "type": "Suite",
+    "price": 535,
+    "description": "Experience ultimate luxury at our Tokyo location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Spa",
+      "Pool",
+      "Kitchen",
+      "Parking",
+      "Balcony"
+    ],
+    "images": [
+      "/images/luxury_restaurant.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Japan",
+    "city": "Tokyo",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.569Z",
+    "updatedAt": "2026-02-01T12:58:59.811Z",
+    "rating": 3.7,
+    "reviews": 21
+  },
+  {
+    "_id": "25d5e653-b9b0-4ee3-a3df-b90419330b86",
+    "name": "Suite at Kyoto 5",
+    "type": "Suite",
+    "price": 293,
+    "description": "Experience ultimate luxury at our Kyoto location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "WiFi",
+      "Pool",
+      "Bar",
+      "Parking",
+      "Gym"
+    ],
+    "images": [
+      "/images/luxury_spa.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Japan",
+    "city": "Kyoto",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.634Z",
+    "updatedAt": "2026-02-01T12:58:59.835Z",
+    "rating": 4.7,
+    "reviews": 12
+  },
+  {
+    "_id": "8d0d2309-ba55-4d88-a6ec-1fb2eb851e2c",
+    "name": "Suite at Kyoto 6",
+    "type": "Suite",
+    "price": 305,
+    "description": "Experience ultimate luxury at our Kyoto location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "WiFi",
+      "Pool",
+      "Ocean View",
+      "Spa",
+      "Gym"
+    ],
+    "images": [
+      "/images/luxury_gym.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Japan",
+    "city": "Kyoto",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.717Z",
+    "updatedAt": "2026-02-01T12:58:59.856Z",
+    "rating": 5,
+    "reviews": 23
+  },
+  {
+    "_id": "d1aad4c7-cd77-4388-a7e6-81f8eb6fcd82",
+    "name": "Double at Santorini 1",
+    "type": "Double",
+    "price": 588,
+    "description": "Experience ultimate luxury at our Santorini location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "WiFi",
+      "Cinema",
+      "AC",
+      "Spa",
+      "Balcony"
+    ],
+    "images": [
+      "/images/luxury_greece.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 2,
+    "location": "Greece",
+    "city": "Santorini",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.806Z",
+    "updatedAt": "2026-02-03T11:15:52.449Z",
+    "rating": 3.6666666666666665,
+    "reviews": 3,
+    "reviewsList": [
+      {
+        "user": "5fe2ee1c-2959-4e96-ba5a-d524b3f5f780",
+        "name": "Anish",
+        "rating": 3,
+        "comment": "nice",
+        "date": "2026-02-03T11:13:02.501Z"
+      },
+      {
+        "user": "5fe2ee1c-2959-4e96-ba5a-d524b3f5f780",
+        "name": "Anish",
+        "rating": 3,
+        "comment": "123",
+        "date": "2026-02-03T11:13:36.083Z"
+      },
+      {
+        "user": "5fe2ee1c-2959-4e96-ba5a-d524b3f5f780",
+        "name": "Anish",
+        "rating": 5,
+        "comment": "nice",
+        "date": "2026-02-03T11:15:52.448Z"
+      }
+    ]
+  },
+  {
+    "_id": "586e8c03-0042-4f9d-b7b8-7fd7fee0c78a",
+    "name": "Single at Santorini 2",
+    "type": "Single",
+    "price": 553,
+    "description": "Experience ultimate luxury at our Santorini location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Balcony",
+      "Breakfast",
+      "AC",
+      "Parking",
+      "WiFi"
+    ],
+    "images": [
+      "/images/luxury_interior.png",
+      "/images/luxury_greece.png"
+    ],
+    "maxGuests": 1,
+    "location": "Greece",
+    "city": "Santorini",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:01.938Z",
+    "updatedAt": "2026-02-01T12:58:59.930Z",
+    "rating": 4.4,
+    "reviews": 13
+  },
+  {
+    "_id": "42fd7371-3a9e-49c5-9e0c-d132831bae33",
+    "name": "Deluxe at Santorini 3",
+    "type": "Deluxe",
+    "price": 554,
+    "description": "Experience ultimate luxury at our Santorini location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Spa",
+      "WiFi",
+      "Parking",
+      "Pool",
+      "Gym"
+    ],
+    "images": [
+      "/images/luxury_bar.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Greece",
+    "city": "Santorini",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:02.043Z",
+    "updatedAt": "2026-02-01T12:58:59.960Z",
+    "rating": 3.9,
+    "reviews": 47
+  },
+  {
+    "_id": "e1443ca2-cfbd-4765-a95d-d6c0f1687338",
+    "name": "Suite at Athens 4",
+    "type": "Suite",
+    "price": 180,
+    "description": "Experience ultimate luxury at our Athens location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Balcony",
+      "Cinema",
+      "WiFi",
+      "Parking",
+      "Breakfast"
+    ],
+    "images": [
+      "/images/luxury_restaurant.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Greece",
+    "city": "Athens",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:02.174Z",
+    "updatedAt": "2026-02-01T12:58:59.990Z",
+    "rating": 4.5,
+    "reviews": 15
+  },
+  {
+    "_id": "4e8276ce-3610-47a8-a565-ddb1576b579a",
+    "name": "Suite at Santorini 5",
+    "type": "Suite",
+    "price": 399,
+    "description": "Experience ultimate luxury at our Santorini location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Breakfast",
+      "WiFi",
+      "Kitchen",
+      "Balcony",
+      "Pool"
+    ],
+    "images": [
+      "/images/luxury_spa.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Greece",
+    "city": "Santorini",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:02.385Z",
+    "updatedAt": "2026-02-01T12:59:00.028Z",
+    "rating": 4.9,
+    "reviews": 30
+  },
+  {
+    "_id": "053d6eae-b419-4da2-a4fb-c3b9c6d7a7cd",
+    "name": "Deluxe at Athens 6",
+    "type": "Deluxe",
+    "price": 321,
+    "description": "Experience ultimate luxury at our Athens location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Pool",
+      "WiFi",
+      "Kitchen",
+      "Parking",
+      "Spa"
+    ],
+    "images": [
+      "/images/luxury_gym.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Greece",
+    "city": "Athens",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:02.406Z",
+    "updatedAt": "2026-02-01T12:59:00.054Z",
+    "rating": 3.5,
+    "reviews": 38
+  },
+  {
+    "_id": "15cd8688-de76-4641-9dc1-d0ee720dd12c",
+    "name": "Deluxe at Dubai 1",
+    "type": "Deluxe",
+    "price": 467,
+    "description": "Experience ultimate luxury at our Dubai location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Pool",
+      "Gym",
+      "WiFi",
+      "Cinema",
+      "Spa"
+    ],
+    "images": [
+      "/images/luxury_dubai.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "UAE",
+    "city": "Dubai",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:02.458Z",
+    "updatedAt": "2026-02-01T12:59:00.088Z",
+    "rating": 4.5,
+    "reviews": 21
+  },
+  {
+    "_id": "04083f35-c701-44b2-a789-4a05b1a04b49",
+    "name": "Single at Dubai 2",
+    "type": "Single",
+    "price": 391,
+    "description": "Experience ultimate luxury at our Dubai location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "WiFi",
+      "Breakfast",
+      "Pool",
+      "Ocean View",
+      "Gym"
+    ],
+    "images": [
+      "/images/luxury_interior.png",
+      "/images/luxury_dubai.png"
+    ],
+    "maxGuests": 1,
+    "location": "UAE",
+    "city": "Dubai",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:02.531Z",
+    "updatedAt": "2026-02-01T12:59:00.115Z",
+    "rating": 3.6,
+    "reviews": 50
+  },
+  {
+    "_id": "6956884e-8519-43aa-ac79-84c7166b0333",
+    "name": "Penthouse at Abu Dhabi 3",
+    "type": "Penthouse",
+    "price": 565,
+    "description": "Experience ultimate luxury at our Abu Dhabi location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Bar",
+      "Spa",
+      "Gym",
+      "Cinema",
+      "Kitchen"
+    ],
+    "images": [
+      "/images/luxury_bar.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "UAE",
+    "city": "Abu Dhabi",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:02.607Z",
+    "updatedAt": "2026-02-01T12:59:00.137Z",
+    "rating": 4.7,
+    "reviews": 53
+  },
+  {
+    "_id": "0e72c87b-2e42-4746-a96d-a71760c820c4",
+    "name": "Single at Abu Dhabi 4",
+    "type": "Single",
+    "price": 219,
+    "description": "Experience ultimate luxury at our Abu Dhabi location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Pool",
+      "WiFi",
+      "Kitchen",
+      "Gym",
+      "Ocean View"
+    ],
+    "images": [
+      "/images/luxury_restaurant.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 1,
+    "location": "UAE",
+    "city": "Abu Dhabi",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:02.739Z",
+    "updatedAt": "2026-02-01T12:59:00.159Z",
+    "rating": 4.5,
+    "reviews": 12
+  },
+  {
+    "_id": "4ba3eaed-9557-4ccd-80cd-f27147463791",
+    "name": "Single at Dubai 5",
+    "type": "Single",
+    "price": 236,
+    "description": "Experience ultimate luxury at our Dubai location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Parking",
+      "Gym",
+      "Kitchen",
+      "Cinema",
+      "Spa"
+    ],
+    "images": [
+      "/images/luxury_spa.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 1,
+    "location": "UAE",
+    "city": "Dubai",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:02.851Z",
+    "updatedAt": "2026-02-01T12:59:00.185Z",
+    "rating": 4.6,
+    "reviews": 45
+  },
+  {
+    "_id": "57379b8a-17c9-46b0-a74e-2c359ffb8d83",
+    "name": "Penthouse at Abu Dhabi 6",
+    "type": "Penthouse",
+    "price": 288,
+    "description": "Experience ultimate luxury at our Abu Dhabi location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Ocean View",
+      "AC",
+      "Parking",
+      "Gym",
+      "Balcony"
+    ],
+    "images": [
+      "/images/luxury_gym.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "UAE",
+    "city": "Abu Dhabi",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:02.929Z",
+    "updatedAt": "2026-02-01T12:59:00.222Z",
+    "rating": 4.3,
+    "reviews": 44
+  },
+  {
+    "_id": "40b47833-ce2f-451d-9684-68ad9bf9fa42",
+    "name": "Single at Maafushi 1",
+    "type": "Single",
+    "price": 382,
+    "description": "Experience ultimate luxury at our Maafushi location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Breakfast",
+      "Cinema",
+      "Balcony",
+      "WiFi",
+      "Kitchen"
+    ],
+    "images": [
+      "/images/luxury_maldives.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 1,
+    "location": "Maldives",
+    "city": "Maafushi",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.021Z",
+    "updatedAt": "2026-02-01T12:59:00.256Z",
+    "rating": 4.7,
+    "reviews": 18
+  },
+  {
+    "_id": "1d3464ff-6efa-4d4b-b51e-4d3cd0f5ae10",
+    "name": "Single at Maafushi 2",
+    "type": "Single",
+    "price": 383,
+    "description": "Experience ultimate luxury at our Maafushi location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Bar",
+      "WiFi",
+      "Kitchen",
+      "Pool",
+      "Parking"
+    ],
+    "images": [
+      "/images/luxury_interior.png",
+      "/images/luxury_maldives.png"
+    ],
+    "maxGuests": 1,
+    "location": "Maldives",
+    "city": "Maafushi",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.043Z",
+    "updatedAt": "2026-02-01T12:59:00.298Z",
+    "rating": 4,
+    "reviews": 42
+  },
+  {
+    "_id": "ef678758-d8a8-4367-86b6-b4b00164e7af",
+    "name": "Double at Male 3",
+    "type": "Double",
+    "price": 623,
+    "description": "Experience ultimate luxury at our Male location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "WiFi",
+      "Gym",
+      "Pool",
+      "Cinema",
+      "Breakfast"
+    ],
+    "images": [
+      "/images/luxury_bar.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 2,
+    "location": "Maldives",
+    "city": "Male",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.071Z",
+    "updatedAt": "2026-02-01T12:59:00.321Z",
+    "rating": 4.8,
+    "reviews": 14
+  },
+  {
+    "_id": "4f0f2149-7131-4dfc-87f8-864970b2c86e",
+    "name": "Suite at Maafushi 4",
+    "type": "Suite",
+    "price": 429,
+    "description": "Experience ultimate luxury at our Maafushi location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "AC",
+      "Balcony",
+      "Gym",
+      "WiFi",
+      "Spa"
+    ],
+    "images": [
+      "/images/luxury_restaurant.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Maldives",
+    "city": "Maafushi",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.135Z",
+    "updatedAt": "2026-02-01T12:59:00.345Z",
+    "rating": 4,
+    "reviews": 50
+  },
+  {
+    "_id": "4a9101a7-f33b-41c7-9227-e85e1fc8c73c",
+    "name": "Double at Maafushi 5",
+    "type": "Double",
+    "price": 629,
+    "description": "Experience ultimate luxury at our Maafushi location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Pool",
+      "Balcony",
+      "WiFi",
+      "Breakfast",
+      "Bar"
+    ],
+    "images": [
+      "/images/luxury_spa.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 2,
+    "location": "Maldives",
+    "city": "Maafushi",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.172Z",
+    "updatedAt": "2026-02-01T12:59:00.368Z",
+    "rating": 4.1,
+    "reviews": 31
+  },
+  {
+    "_id": "b69c0761-e82f-4252-bd2b-7b289cfcdae7",
+    "name": "Deluxe at Male 6",
+    "type": "Deluxe",
+    "price": 306,
+    "description": "Experience ultimate luxury at our Male location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Gym",
+      "Cinema",
+      "Pool",
+      "Ocean View",
+      "Spa"
+    ],
+    "images": [
+      "/images/luxury_gym.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Maldives",
+    "city": "Male",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.207Z",
+    "updatedAt": "2026-02-01T12:59:00.394Z",
+    "rating": 3.8,
+    "reviews": 42
+  },
+  {
+    "_id": "a435ce93-84bb-4ff8-8c02-108b4e6c144e",
+    "name": "Single at Phuket 1",
+    "type": "Single",
+    "price": 283,
+    "description": "Experience ultimate luxury at our Phuket location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "WiFi",
+      "Breakfast",
+      "Pool",
+      "Spa",
+      "Kitchen"
+    ],
+    "images": [
+      "/images/luxury_thailand.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 1,
+    "location": "Thailand",
+    "city": "Phuket",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.284Z",
+    "updatedAt": "2026-02-01T12:59:00.430Z",
+    "rating": 4.6,
+    "reviews": 31
+  },
+  {
+    "_id": "4735aa1e-e105-4ea8-8bee-fff81bee90a3",
+    "name": "Single at Bangkok 2",
+    "type": "Single",
+    "price": 243,
+    "description": "Experience ultimate luxury at our Bangkok location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Bar",
+      "Ocean View",
+      "Breakfast",
+      "Parking",
+      "Gym"
+    ],
+    "images": [
+      "/images/luxury_interior.png",
+      "/images/luxury_thailand.png"
+    ],
+    "maxGuests": 1,
+    "location": "Thailand",
+    "city": "Bangkok",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.335Z",
+    "updatedAt": "2026-02-01T12:59:00.459Z",
+    "rating": 4.8,
+    "reviews": 25
+  },
+  {
+    "_id": "6ed0a1ed-d453-4833-b87e-74040235c8f2",
+    "name": "Suite at Phuket 3",
+    "type": "Suite",
+    "price": 267,
+    "description": "Experience ultimate luxury at our Phuket location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "AC",
+      "Gym",
+      "Ocean View",
+      "Balcony",
+      "Kitchen"
+    ],
+    "images": [
+      "/images/luxury_bar.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Thailand",
+    "city": "Phuket",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.367Z",
+    "updatedAt": "2026-02-01T12:59:00.482Z",
+    "rating": 4.9,
+    "reviews": 47
+  },
+  {
+    "_id": "9b8abd1c-bbf4-4a03-8f0b-824a6832eea3",
+    "name": "Double at Bangkok 4",
+    "type": "Double",
+    "price": 573,
+    "description": "Experience ultimate luxury at our Bangkok location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Balcony",
+      "WiFi",
+      "Kitchen",
+      "Pool",
+      "Parking"
+    ],
+    "images": [
+      "/images/luxury_restaurant.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 2,
+    "location": "Thailand",
+    "city": "Bangkok",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.391Z",
+    "updatedAt": "2026-02-01T12:59:00.505Z",
+    "rating": 4.6,
+    "reviews": 8
+  },
+  {
+    "_id": "68e4a3cd-30d0-470e-a6e6-75b6cda1808a",
+    "name": "Double at Phuket 5",
+    "type": "Double",
+    "price": 356,
+    "description": "Experience ultimate luxury at our Phuket location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Bar",
+      "Cinema",
+      "WiFi",
+      "AC",
+      "Pool"
+    ],
+    "images": [
+      "/images/luxury_spa.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 2,
+    "location": "Thailand",
+    "city": "Phuket",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.418Z",
+    "updatedAt": "2026-02-01T12:59:00.532Z",
+    "rating": 3.9,
+    "reviews": 31
+  },
+  {
+    "_id": "2af5e379-9d92-4c6e-a361-6caf7e629f22",
+    "name": "Single at Chiang Mai 6",
+    "type": "Single",
+    "price": 585,
+    "description": "Experience ultimate luxury at our Chiang Mai location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Gym",
+      "AC",
+      "Cinema",
+      "Spa",
+      "Parking"
+    ],
+    "images": [
+      "/images/luxury_gym.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 1,
+    "location": "Thailand",
+    "city": "Chiang Mai",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.469Z",
+    "updatedAt": "2026-02-01T12:59:00.558Z",
+    "rating": 3.7,
+    "reviews": 39
+  },
+  {
+    "_id": "c07f3442-08bf-4873-a34e-a6ec13b6b271",
+    "name": "Penthouse at Melbourne 1",
+    "type": "Penthouse",
+    "price": 307,
+    "description": "Experience ultimate luxury at our Melbourne location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "WiFi",
+      "Pool",
+      "Ocean View",
+      "Parking",
+      "Bar"
+    ],
+    "images": [
+      "/images/luxury_australia.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Australia",
+    "city": "Melbourne",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.597Z",
+    "updatedAt": "2026-02-01T12:59:00.581Z",
+    "rating": 4.6,
+    "reviews": 28
+  },
+  {
+    "_id": "f1a5a413-b8f3-44a3-8f48-75398aaa7d4a",
+    "name": "Single at Melbourne 2",
+    "type": "Single",
+    "price": 362,
+    "description": "Experience ultimate luxury at our Melbourne location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Kitchen",
+      "WiFi",
+      "Pool",
+      "Cinema",
+      "Balcony"
+    ],
+    "images": [
+      "/images/luxury_interior.png",
+      "/images/luxury_australia.png"
+    ],
+    "maxGuests": 1,
+    "location": "Australia",
+    "city": "Melbourne",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.673Z",
+    "updatedAt": "2026-02-01T12:59:00.609Z",
+    "rating": 4.9,
+    "reviews": 10
+  },
+  {
+    "_id": "1e4a5e09-235f-4afb-b61b-abcab8db90d9",
+    "name": "Double at Melbourne 3",
+    "type": "Double",
+    "price": 522,
+    "description": "Experience ultimate luxury at our Melbourne location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Bar",
+      "WiFi",
+      "Parking",
+      "AC",
+      "Balcony"
+    ],
+    "images": [
+      "/images/luxury_bar.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 2,
+    "location": "Australia",
+    "city": "Melbourne",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.725Z",
+    "updatedAt": "2026-02-01T12:59:00.632Z",
+    "rating": 5,
+    "reviews": 39
+  },
+  {
+    "_id": "952c9eaa-5d96-4ed8-b9b0-f5df1326ca1c",
+    "name": "Penthouse at Melbourne 4",
+    "type": "Penthouse",
+    "price": 426,
+    "description": "Experience ultimate luxury at our Melbourne location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Bar",
+      "Breakfast",
+      "Kitchen",
+      "WiFi",
+      "Cinema"
+    ],
+    "images": [
+      "/images/luxury_restaurant.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Australia",
+    "city": "Melbourne",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.854Z",
+    "updatedAt": "2026-02-01T12:59:00.656Z",
+    "rating": 4.9,
+    "reviews": 29
+  },
+  {
+    "_id": "984e8283-4d2f-4a65-a558-dc13acec9506",
+    "name": "Suite at Sydney 5",
+    "type": "Suite",
+    "price": 162,
+    "description": "Experience ultimate luxury at our Sydney location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "AC",
+      "Parking",
+      "Bar",
+      "Breakfast",
+      "Balcony"
+    ],
+    "images": [
+      "/images/luxury_spa.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Australia",
+    "city": "Sydney",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:03.923Z",
+    "updatedAt": "2026-02-01T12:59:00.680Z",
+    "rating": 4,
+    "reviews": 40
+  },
+  {
+    "_id": "3ea4a0c2-972f-48c2-94a7-f1405b478a3c",
+    "name": "Penthouse at Melbourne 6",
+    "type": "Penthouse",
+    "price": 393,
+    "description": "Experience ultimate luxury at our Melbourne location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Gym",
+      "Spa",
+      "Cinema",
+      "Balcony",
+      "AC"
+    ],
+    "images": [
+      "/images/luxury_gym.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Australia",
+    "city": "Melbourne",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:04.035Z",
+    "updatedAt": "2026-02-01T12:59:00.709Z",
+    "rating": 4.8,
+    "reviews": 38
+  },
+  {
+    "_id": "ba2a3e27-7ce6-4d53-b2b8-bd8e4edefe1d",
+    "name": "Single at Rio de Janeiro 1",
+    "type": "Single",
+    "price": 179,
+    "description": "Experience ultimate luxury at our Rio de Janeiro location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Ocean View",
+      "WiFi",
+      "Bar",
+      "Balcony",
+      "AC"
+    ],
+    "images": [
+      "/images/luxury_brazil.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 1,
+    "location": "Brazil",
+    "city": "Rio de Janeiro",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:04.183Z",
+    "updatedAt": "2026-02-01T12:59:00.737Z",
+    "rating": 4,
+    "reviews": 19
+  },
+  {
+    "_id": "24800eb5-2f0c-42e9-bdd9-a5d37d2e6db4",
+    "name": "Double at Sao Paulo 2",
+    "type": "Double",
+    "price": 576,
+    "description": "Experience ultimate luxury at our Sao Paulo location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "WiFi",
+      "Ocean View",
+      "Balcony",
+      "AC",
+      "Pool"
+    ],
+    "images": [
+      "/images/luxury_interior.png",
+      "/images/luxury_brazil.png"
+    ],
+    "maxGuests": 2,
+    "location": "Brazil",
+    "city": "Sao Paulo",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:04.284Z",
+    "updatedAt": "2026-02-01T12:59:00.759Z",
+    "rating": 4.2,
+    "reviews": 12
+  },
+  {
+    "_id": "d3e1afa9-ade3-45b5-afff-bbcff7be835d",
+    "name": "Double at Rio de Janeiro 3",
+    "type": "Double",
+    "price": 412,
+    "description": "Experience ultimate luxury at our Rio de Janeiro location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Bar",
+      "WiFi",
+      "AC",
+      "Pool",
+      "Ocean View"
+    ],
+    "images": [
+      "/images/luxury_bar.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 2,
+    "location": "Brazil",
+    "city": "Rio de Janeiro",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:04.314Z",
+    "updatedAt": "2026-02-01T12:59:00.780Z",
+    "rating": 4.5,
+    "reviews": 29
+  },
+  {
+    "_id": "97d536eb-bc44-4d7d-bd7a-1fa4e49ff9d4",
+    "name": "Deluxe at Rio de Janeiro 4",
+    "type": "Deluxe",
+    "price": 601,
+    "description": "Experience ultimate luxury at our Rio de Janeiro location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Balcony",
+      "Gym",
+      "Parking",
+      "Bar",
+      "Breakfast"
+    ],
+    "images": [
+      "/images/luxury_restaurant.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Brazil",
+    "city": "Rio de Janeiro",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:04.338Z",
+    "updatedAt": "2026-02-01T12:59:00.803Z",
+    "rating": 4.2,
+    "reviews": 11
+  },
+  {
+    "_id": "fb78436d-bd52-483b-9bf0-5d373562434a",
+    "name": "Suite at Rio de Janeiro 5",
+    "type": "Suite",
+    "price": 422,
+    "description": "Experience ultimate luxury at our Rio de Janeiro location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "AC",
+      "Kitchen",
+      "Parking",
+      "Gym",
+      "Pool"
+    ],
+    "images": [
+      "/images/luxury_spa.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Brazil",
+    "city": "Rio de Janeiro",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:04.359Z",
+    "updatedAt": "2026-02-01T12:59:00.824Z",
+    "rating": 4.1,
+    "reviews": 14
+  },
+  {
+    "_id": "aa570878-0263-4645-a996-11cfc79a1d4a",
+    "name": "Suite at Sao Paulo 6",
+    "type": "Suite",
+    "price": 367,
+    "description": "Experience ultimate luxury at our Sao Paulo location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "AC",
+      "Pool",
+      "WiFi",
+      "Breakfast",
+      "Parking"
+    ],
+    "images": [
+      "/images/luxury_gym.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Brazil",
+    "city": "Sao Paulo",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:04.384Z",
+    "updatedAt": "2026-02-01T12:59:00.845Z",
+    "rating": 3.6,
+    "reviews": 27
+  },
+  {
+    "_id": "f62d2c5c-87dc-4792-b7fa-2d553cce695e",
+    "name": "Deluxe at Cancun 1",
+    "type": "Deluxe",
+    "price": 469,
+    "description": "Experience ultimate luxury at our Cancun location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Parking",
+      "Ocean View",
+      "Cinema",
+      "Kitchen",
+      "Breakfast"
+    ],
+    "images": [
+      "/images/luxury_mexico.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Mexico",
+    "city": "Cancun",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:04.536Z",
+    "updatedAt": "2026-02-01T12:59:00.874Z",
+    "rating": 3.9,
+    "reviews": 36
+  },
+  {
+    "_id": "dd000ae7-e115-46a4-92ec-ba5b18e27031",
+    "name": "Penthouse at Tulum 2",
+    "type": "Penthouse",
+    "price": 200,
+    "description": "Experience ultimate luxury at our Tulum location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Gym",
+      "WiFi",
+      "Kitchen",
+      "Bar",
+      "Breakfast"
+    ],
+    "images": [
+      "/images/luxury_interior.png",
+      "/images/luxury_mexico.png"
+    ],
+    "maxGuests": 6,
+    "location": "Mexico",
+    "city": "Tulum",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:04.668Z",
+    "updatedAt": "2026-02-01T12:59:00.898Z",
+    "rating": 4.7,
+    "reviews": 39
+  },
+  {
+    "_id": "8268648b-5530-4faf-a379-6d7d6370351d",
+    "name": "Double at Mexico City 3",
+    "type": "Double",
+    "price": 244,
+    "description": "Experience ultimate luxury at our Mexico City location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Ocean View",
+      "Parking",
+      "Breakfast",
+      "Bar",
+      "WiFi"
+    ],
+    "images": [
+      "/images/luxury_bar.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 2,
+    "location": "Mexico",
+    "city": "Mexico City",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:04.716Z",
+    "updatedAt": "2026-02-01T12:59:00.926Z",
+    "rating": 4.8,
+    "reviews": 22
+  },
+  {
+    "_id": "f7b3c21c-8c59-4fc8-9836-bb606fd0ebda",
+    "name": "Suite at Tulum 4",
+    "type": "Suite",
+    "price": 247,
+    "description": "Experience ultimate luxury at our Tulum location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Spa",
+      "Breakfast",
+      "Pool",
+      "Cinema",
+      "Gym"
+    ],
+    "images": [
+      "/images/luxury_restaurant.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Mexico",
+    "city": "Tulum",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:04.806Z",
+    "updatedAt": "2026-02-01T12:59:00.951Z",
+    "rating": 3.5,
+    "reviews": 31
+  },
+  {
+    "_id": "35a12ee0-bda6-49cf-b7fb-9ffd3e8801b4",
+    "name": "Suite at Cancun 5",
+    "type": "Suite",
+    "price": 566,
+    "description": "Experience ultimate luxury at our Cancun location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "Parking",
+      "Gym",
+      "Breakfast",
+      "WiFi",
+      "Bar"
+    ],
+    "images": [
+      "/images/luxury_spa.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Mexico",
+    "city": "Cancun",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:04.856Z",
+    "updatedAt": "2026-02-01T12:59:00.975Z",
+    "rating": 4.6,
+    "reviews": 36
+  },
+  {
+    "_id": "103f32e3-5e75-4a8c-9133-67013f1f78fd",
+    "name": "Penthouse at Mexico City 6",
+    "type": "Penthouse",
+    "price": 159,
+    "description": "Experience ultimate luxury at our Mexico City location. Featuring world-class amenities and AI-curated designs.",
+    "isAvailable": true,
+    "features": [
+      "WiFi",
+      "Balcony",
+      "Bar",
+      "Gym",
+      "Breakfast"
+    ],
+    "images": [
+      "/images/luxury_gym.png",
+      "/images/luxury_lounge.png"
+    ],
+    "maxGuests": 6,
+    "location": "Mexico",
+    "city": "Mexico City",
+    "availability": true,
+    "createdAt": "2026-02-01T05:04:04.934Z",
+    "updatedAt": "2026-02-01T12:59:01.010Z",
+    "rating": 3.6,
+    "reviews": 6
+  },
+  {
+    "_id": "bf1bfd05-136b-495d-9d70-1a48c1d96c89",
+    "name": "Tokyo Zen Suite",
+    "type": "Suite",
+    "price": 650,
+    "description": "Minimalist luxury in the heart of Shibuya. Experience the best of Japan.",
+    "location": "Japan",
+    "city": "Tokyo",
+    "images": [
+      "/images/hero/hero_1.png"
+    ],
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Concierge"
+    ],
+    "rating": 3.9,
+    "reviews": 54,
+    "createdAt": "2026-02-01T06:36:29.413Z",
+    "updatedAt": "2026-02-01T12:59:01.052Z"
+  },
+  {
+    "_id": "4264ce96-e471-42ef-83bc-a211bf98e2e3",
+    "name": "Kyoto Ryokan",
+    "type": "Villa",
+    "price": 800,
+    "description": "Traditional experience with private onsen. Experience the best of Japan.",
+    "location": "Japan",
+    "city": "Kyoto",
+    "images": [
+      "/images/hero/hero_5.png"
+    ],
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Concierge"
+    ],
+    "rating": 4,
+    "reviews": 43,
+    "createdAt": "2026-02-01T06:36:29.458Z",
+    "updatedAt": "2026-02-01T12:59:01.085Z"
+  },
+  {
+    "_id": "b57d0c21-3fe4-4e14-884c-1bd2f612b5a5",
+    "name": "Burj View Penthouse",
+    "type": "Penthouse",
+    "price": 1200,
+    "description": "Unmatched skyline views. Experience the best of UAE.",
+    "location": "UAE",
+    "city": "Dubai",
+    "images": [
+      "/images/hero/hero_3.png"
+    ],
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Concierge"
+    ],
+    "rating": 3.6,
+    "reviews": 20,
+    "createdAt": "2026-02-01T06:36:29.514Z",
+    "updatedAt": "2026-02-01T12:59:01.130Z"
+  },
+  {
+    "_id": "ab7ada9a-0748-4e44-9263-80dc05722d0a",
+    "name": "Palm Jumeirah Villa",
+    "type": "Villa",
+    "price": 1500,
+    "description": "Private beach access. Experience the best of UAE.",
+    "location": "UAE",
+    "city": "Dubai",
+    "images": [
+      "/images/hero/hero_1.png"
+    ],
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Concierge"
+    ],
+    "rating": 3.6,
+    "reviews": 11,
+    "createdAt": "2026-02-01T06:36:29.553Z",
+    "updatedAt": "2026-02-01T12:59:01.152Z"
+  },
+  {
+    "_id": "e6f351d3-9ad1-4050-b64e-610e3a785377",
+    "name": "Overwater Bungalow",
+    "type": "Villa",
+    "price": 2000,
+    "description": "Direct ocean access and glass floors. Experience the best of Maldives.",
+    "location": "Maldives",
+    "city": "Malé",
+    "images": [
+      "/images/hero/hero_2.png"
+    ],
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Concierge"
+    ],
+    "rating": 4.5,
+    "reviews": 43,
+    "createdAt": "2026-02-01T06:36:29.615Z",
+    "updatedAt": "2026-02-01T12:59:01.187Z"
+  },
+  {
+    "_id": "14f131cf-bbcb-441f-a495-241f408c7f5b",
+    "name": "Sunset Beach Villa",
+    "type": "Villa",
+    "price": 1800,
+    "description": "Private pool on the sand. Experience the best of Maldives.",
+    "location": "Maldives",
+    "city": "Malé",
+    "images": [
+      "/images/hero/hero_2.png"
+    ],
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Concierge"
+    ],
+    "rating": 4.7,
+    "reviews": 41,
+    "createdAt": "2026-02-01T06:36:29.737Z",
+    "updatedAt": "2026-02-01T12:59:01.239Z"
+  },
+  {
+    "_id": "95be4ae3-235d-47a9-9356-90602eed4144",
+    "name": "Eiffel Tower Suite",
+    "type": "Suite",
+    "price": 900,
+    "description": "Romantic views of the Iron Lady. Experience the best of France.",
+    "location": "France",
+    "city": "Paris",
+    "images": [
+      "/images/hero/hero_3.png"
+    ],
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Concierge"
+    ],
+    "rating": 3.5,
+    "reviews": 48,
+    "createdAt": "2026-02-01T06:36:29.806Z",
+    "updatedAt": "2026-02-01T12:59:01.308Z"
+  },
+  {
+    "_id": "69b7107d-c6a3-475d-bf83-29c13bd64fc7",
+    "name": "Riviera Retreat",
+    "type": "Villa",
+    "price": 1100,
+    "description": "Mediterranean luxury. Experience the best of France.",
+    "location": "France",
+    "city": "Nice",
+    "images": [
+      "/images/hero/hero_1.png"
+    ],
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Concierge"
+    ],
+    "rating": 4.2,
+    "reviews": 45,
+    "createdAt": "2026-02-01T06:36:29.891Z",
+    "updatedAt": "2026-02-01T12:59:01.345Z"
+  },
+  {
+    "_id": "c04123ff-69db-4f01-ad63-45b89e625e02",
+    "name": "Venetian Canal Palazzo",
+    "type": "Suite",
+    "price": 850,
+    "description": "Historic charm on the water. Experience the best of Italy.",
+    "location": "Italy",
+    "city": "Venice",
+    "images": [
+      "/images/hero/hero_2.png"
+    ],
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Concierge"
+    ],
+    "rating": 4.5,
+    "reviews": 49,
+    "createdAt": "2026-02-01T06:36:29.961Z",
+    "updatedAt": "2026-02-01T12:59:01.372Z"
+  },
+  {
+    "_id": "2e89bc87-eb19-4220-979b-c74ecfad57ad",
+    "name": "Tuscan Vineyard Estate",
+    "type": "Villa",
+    "price": 700,
+    "description": "Rolling hills and fine wine. Experience the best of Italy.",
+    "location": "Italy",
+    "city": "Florence",
+    "images": [
+      "/images/hero/hero_5.png"
+    ],
+    "amenities": [
+      "WiFi",
+      "Pool",
+      "Spa",
+      "Concierge"
+    ],
+    "rating": 3.5,
+    "reviews": 24,
+    "createdAt": "2026-02-01T06:36:30.137Z",
+    "updatedAt": "2026-02-01T12:59:01.398Z"
+  }
+]

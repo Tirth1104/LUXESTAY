@@ -1,0 +1,54 @@
+[
+  {
+    "_id": "76abe19b-5c49-45e8-a102-38b0ee125a0c",
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "password": "$2a$10$fNJqX4G1eA0hzkgNlc.nkeNt4SO42gsftJy7I1FnOayP87OBlttU2",
+    "role": "user",
+    "createdAt": "2026-01-30T09:37:33.845Z",
+    "updatedAt": "2026-02-01T12:38:46.424Z",
+    "walletBalance": 2871
+  },
+  {
+    "_id": "3462c6a6-712d-4505-bef8-172bd6b19e70",
+    "name": "Charlie Brown",
+    "email": "charlie@example.com",
+    "password": "$2a$10$BAQ5rqpr38NSA..YbAQdiO/7wbs8AWbyxZcrA1/BPQWbnqHde21gi",
+    "role": "user",
+    "createdAt": "2026-01-30T09:37:33.937Z",
+    "updatedAt": "2026-02-02T04:31:54.320Z",
+    "walletBalance": 3913
+  },
+  {
+    "_id": "7d865901-340e-4e19-ac03-63ee1a590dbd",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "password": "$2a$10$YNOEZ3fAswJinhrAViDSzuLWIJFEImlh0OQG5jECzOXvWiM4qevvS",
+    "role": "admin",
+    "createdAt": "2026-01-30T09:37:34.039Z",
+    "updatedAt": "2026-02-03T12:23:11.138Z",
+    "walletBalance": 42650,
+    "loyaltyPoints": 110
+  },
+  {
+    "_id": "8255f092-ebfb-4fb7-89d0-0917916dfe53",
+    "name": "Tirth Patel",
+    "email": "tirth9452@gmail.com",
+    "password": "$2a$10$tNlx5IU3aY1d8iz3RAzmWOG1Ft7HimOcAvZzRk8olhZz8UH.0x75O",
+    "role": "guest",
+    "createdAt": "2026-02-01T11:14:46.972Z",
+    "updatedAt": "2026-02-02T04:31:47.631Z",
+    "walletBalance": 9232
+  },
+  {
+    "_id": "c5ae4452-542b-43a0-a8bd-5f8d029a81c5",
+    "name": "Tirth",
+    "email": "tirth@example.com",
+    "password": "$2a$10$GrX1g.G.xNrGbn.b.W/YXuqKJiRxyxwijoG6j5Hdv6./CNUcTaNtG",
+    "role": "guest",
+    "walletBalance": 5130,
+    "createdAt": "2026-02-01T15:48:21.335Z",
+    "updatedAt": "2026-02-02T05:11:06.494Z",
+    "loyaltyPoints": 486
+  }
+]

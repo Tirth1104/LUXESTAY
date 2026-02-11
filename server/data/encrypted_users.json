@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "5b39a4e9-6e71-4e14-b6a1-8d206e415a53",
+    "name": "Tirth",
+    "email": "tirth7301@gmail.com",
+    "password": "467fd575cb91825a3af5c7b0556d5900:c4f0b14d863c30f783e1c3fbbf4214bd",
+    "role": "guest",
+    "walletBalance": 9190,
+    "createdAt": "2026-02-01T17:10:34.007Z",
+    "updatedAt": "2026-02-01T17:15:31.412Z"
+  },
+  {
+    "_id": "5fe2ee1c-2959-4e96-ba5a-d524b3f5f780",
+    "name": "Anish",
+    "email": "anish123@gmail.com",
+    "password": "5a42926b9042a3bffdea0b6b030df48f:2f2f193133a8b9d784d4565634eba963",
+    "role": "guest",
+    "walletBalance": 1180,
+    "wishlist": [],
+    "loyaltyPoints": 882,
+    "createdAt": "2026-02-03T11:10:53.016Z",
+    "updatedAt": "2026-02-03T11:12:33.001Z"
+  }
+]
