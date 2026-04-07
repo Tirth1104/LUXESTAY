@@ -2,7 +2,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import ConfirmationModal from './ConfirmationModal';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, LogOut, ChevronDown, Sun, Moon, Calendar, Bell, Globe } from 'lucide-react'; // Added icons, Globe
+import { Menu, X, LogOut, ChevronDown, Sun, Moon, Calendar, Bell, Globe, User } from 'lucide-react'; // Added icons, Globe
 import { useState, useRef, useEffect } from 'react';
 import { useTheme } from '../context/ThemeContext'; // Import hook
 import { useLanguage } from '../context/LanguageContext'; // Import LanguageContext
@@ -72,7 +72,7 @@ const Navbar = () => {
         setShowLogoutModal(false);
     };
 
-    const countries = ['France', 'Italy', 'Maldives', 'Japan', 'UAE', 'Thailand'];
+    const countries = ['France', 'Italy', 'Maldives', 'Japan', 'UAE', 'Thailand', 'India', 'Germany', 'Canada'];
 
     return (
         <>
@@ -147,13 +147,13 @@ const Navbar = () => {
                                         <span className="text-muted-foreground text-sm font-medium">Hi, {user.name}</span>
                                         <span className="text-secondary text-xs font-bold">Wallet: ${user.walletBalance?.toLocaleString() || 0}</span>
                                     </div>
-                                    <Link to="/my-bookings">
+                                    <Link to="/profile">
                                         <motion.button
                                             whileHover={{ scale: 1.05 }}
                                             whileTap={{ scale: 0.95 }}
                                             className="inline-flex text-white bg-primary hover:bg-primary/90 focus:ring-4 focus:outline-none focus:ring-primary/20 font-medium rounded-full text-xs px-4 py-2 text-center items-center gap-2"
                                         >
-                                            <Calendar size={14} /> My Bookings
+                                            <User size={14} /> Profile
                                         </motion.button>
                                     </Link>
                                     <motion.button
@@ -247,7 +247,7 @@ const Navbar = () => {
                             {user && (
                                 <>
                                     <li className="md:hidden"> {/* Only show on mobile */}
-                                        <Link to="/my-bookings" className="block py-2 px-3 text-muted-foreground rounded hover:text-accent md:p-0 transition-colors">My Bookings</Link>
+                                        <Link to="/profile" className="block py-2 px-3 text-muted-foreground rounded hover:text-accent md:p-0 transition-colors">Profile</Link>
                                     </li>
                                     {user.role === 'admin' && (
                                         <li>

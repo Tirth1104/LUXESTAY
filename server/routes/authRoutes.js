@@ -7,7 +7,7 @@ const bcrypt = require('bcryptjs');
 
 // Generate JWT
 const generateToken = (id) => {
-    return jwt.sign({ id }, process.env.JWT_SECRET, {
+    return jwt.sign({ id }, process.env.JWT_SECRET || 'luxe_stay_secret_fallback_key', {
         expiresIn: '30d',
     });
 };

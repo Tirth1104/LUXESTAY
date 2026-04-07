@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "_id": "59c936f8-0877-4d27-93fa-235cd3f60323",
+    "user": "4aa91879-fdda-4ce2-9bdb-5f96128894fc",
+    "message": "Booking confirmed! You have successfully booked Suite at Kyoto 2 for $3272.",
+    "type": "success",
+    "read": false,
+    "date": "2026-04-07T05:34:18.232Z",
+    "createdAt": "2026-04-07T05:34:18.232Z",
+    "updatedAt": "2026-04-07T05:34:18.232Z"
+  },
+  {
+    "_id": "0d5da718-029a-4ea6-81f5-a9982eb4293a",
+    "user": "7d865901-340e-4e19-ac03-63ee1a590dbd",
+    "message": "New Booking Alert: Suite at Kyoto 2 booked by Tirth for $3272.",
+    "type": "info",
+    "read": false,
+    "date": "2026-04-07T05:34:18.288Z",
+    "createdAt": "2026-04-07T05:34:18.288Z",
+    "updatedAt": "2026-04-07T05:34:18.288Z"
+  },
+  {
+    "_id": "9f31dd13-9e83-4637-b109-fde6f856253f",
+    "user": "4aa91879-fdda-4ce2-9bdb-5f96128894fc",
+    "message": "Booking confirmed! You have successfully booked Penthouse at Lyon 5 for $2008.",
+    "type": "success",
+    "read": false,
+    "date": "2026-04-07T06:07:56.127Z",
+    "createdAt": "2026-04-07T06:07:56.127Z",
+    "updatedAt": "2026-04-07T06:07:56.127Z"
+  },
+  {
+    "_id": "197c9a0e-a038-4726-aea8-12a247fc9c3b",
+    "user": "7d865901-340e-4e19-ac03-63ee1a590dbd",
+    "message": "New Booking Alert: Penthouse at Lyon 5 booked by Tirth for $2008.",
+    "type": "info",
+    "read": false,
+    "date": "2026-04-07T06:07:56.143Z",
+    "createdAt": "2026-04-07T06:07:56.143Z",
+    "updatedAt": "2026-04-07T06:07:56.143Z"
+  },
+  {
+    "_id": "528760dc-76f0-48e3-9b49-11f96739268b",
+    "user": "4aa91879-fdda-4ce2-9bdb-5f96128894fc",
+    "message": "Booking confirmed! You have successfully booked Single at Lyon 4 for $1296.",
+    "type": "success",
+    "read": false,
+    "date": "2026-04-07T06:32:59.995Z",
+    "createdAt": "2026-04-07T06:32:59.995Z",
+    "updatedAt": "2026-04-07T06:32:59.995Z"
+  },
+  {
+    "_id": "916a47c9-6e51-464a-87ab-c75cd2b4c51e",
+    "user": "7d865901-340e-4e19-ac03-63ee1a590dbd",
+    "message": "New Booking Alert: Single at Lyon 4 booked by Tirth for $1296.",
+    "type": "info",
+    "read": false,
+    "date": "2026-04-07T06:33:00.033Z",
+    "createdAt": "2026-04-07T06:33:00.034Z",
+    "updatedAt": "2026-04-07T06:33:00.034Z"
+  }
+]

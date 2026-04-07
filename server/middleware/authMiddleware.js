@@ -12,7 +12,7 @@ const protect = async (req, res, next) => {
         try {
             token = req.headers.authorization.split(' ')[1];
 
-            const decoded = jwt.verify(token, process.env.JWT_SECRET);
+            const decoded = jwt.verify(token, process.env.JWT_SECRET || 'luxe_stay_secret_fallback_key');
 
             // Try to find user in Encrypted DB first, then Old DB
             const EncryptedUser = new JsonDb('encrypted_users');

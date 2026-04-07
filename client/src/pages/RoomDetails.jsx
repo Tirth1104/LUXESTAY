@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import api from '../api/axios';
 import { useAuth } from '../context/AuthContext';
 import { motion } from 'framer-motion';
-import { BedDouble, Users, Star, MapPin, Wifi, Coffee, Tv, Car, CheckCircle, Maximize, Check } from 'lucide-react';
+import { BedDouble, Users, Star, MapPin, Wifi, Coffee, Tv, Car, CheckCircle, Maximize, Check, Heart } from 'lucide-react';
 import ConfirmationModal from '../components/ConfirmationModal';
 
 const RoomDetails = () => {
@@ -143,7 +143,7 @@ const RoomDetails = () => {
                             className={`p-4 rounded-full backdrop-blur-md border transition-all ${isInWishlist ? 'bg-destructive/20 border-destructive/50 text-destructive' : 'bg-background/20 border-white/20 text-white hover:bg-white/20'}`}
                         >
                             <span className="sr-only">Toggle Wishlist</span>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill={isInWishlist ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-heart"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5 4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+                            <Heart className="w-6 h-6" fill={isInWishlist ? "currentColor" : "none"} />
                         </button>
                     </motion.div>
                 </div>

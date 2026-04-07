@@ -37,7 +37,10 @@ const countries = [
     { name: 'Maldives', type: 'BEACH' },
     { name: 'Thailand', type: 'BEACH' },
     { name: 'Australia', type: 'BEACH' },
-    { name: 'Mexico', type: 'BEACH' }
+    { name: 'Mexico', type: 'BEACH' },
+    { name: 'India', type: 'CITY' },
+    { name: 'Germany', type: 'CITY' },
+    { name: 'Canada', type: 'CITY' }
 ];
 
 const cities = {
@@ -50,7 +53,10 @@ const cities = {
     'Thailand': ['Bangkok', 'Phuket', 'Chiang Mai'],
     'Australia': ['Sydney', 'Melbourne', 'Gold Coast'],
     'Brazil': ['Rio de Janeiro', 'Sao Paulo'],
-    'Mexico': ['Cancun', 'Tulum', 'Mexico City']
+    'Mexico': ['Cancun', 'Tulum', 'Mexico City'],
+    'India': ['Mumbai', 'Delhi', 'Jaipur'],
+    'Germany': ['Berlin', 'Munich', 'Frankfurt'],
+    'Canada': ['Toronto', 'Vancouver', 'Montreal']
 };
 
 const roomTypes = ['Single', 'Double', 'Suite', 'Deluxe', 'Penthouse'];

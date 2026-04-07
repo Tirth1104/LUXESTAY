@@ -14,7 +14,6 @@ import AdminRooms from './pages/AdminRooms';
 import RoomForm from './pages/RoomForm';
 
 import BookingForm from './pages/BookingForm';
-import MyBookings from './pages/MyBookings';
 import AdminBookings from './pages/AdminBookings';
 
 import Profile from './pages/Profile';
@@ -54,7 +53,6 @@ function App() {
                   <Route path="/dashboard" element={<PageTransition><Dashboard /></PageTransition>} />
                   <Route path="/profile" element={<PageTransition><Profile /></PageTransition>} />
                   <Route path="/bookings/:roomId" element={<PageTransition><BookingForm /></PageTransition>} />
-                  <Route path="/my-bookings" element={<MyBookings />} />
                 </Route>
 
                 {/* Admin/Staff Routes */}

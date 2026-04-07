@@ -4,11 +4,11 @@ const JsonDb = require('../utils/jsonDb');
 const User = new JsonDb('users');
 const { protect, admin } = require('../middleware/authMiddleware');
 
+const EncryptedUser = new JsonDb('encrypted_users');
+
 // @desc    Get all users
 // @route   GET /api/users
 // @access  Private/Admin
-const EncryptedUser = new JsonDb('encrypted_users');
-
 router.get('/', protect, admin, async (req, res) => {
     try {
         const users = await User.find({});
@@ -22,41 +22,6 @@ router.get('/', protect, admin, async (req, res) => {
             return userWithoutPassword;
         });
         res.json(sanitizedUsers);
-    } catch (error) {
-        res.status(500).json({ message: error.message });
-    }
-});
-
-// @desc    Get user by ID
-// @route   GET /api/users/:id
-// @access  Private/Admin
-router.get('/:id', protect, admin, async (req, res) => {
-    try {
-        const user = await User.findById(req.params.id);
-        if (user) {
-            const { password, ...userWithoutPassword } = user;
-            res.json(userWithoutPassword);
-        } else {
-            res.status(404).json({ message: 'User not found' });
-        }
-    } catch (error) {
-        res.status(500).json({ message: error.message });
-    }
-});
-
-// @desc    Delete user
-// @route   DELETE /api/users/:id
-// @access  Private/Admin
-router.delete('/:id', protect, admin, async (req, res) => {
-    try {
-        const user = await User.findById(req.params.id);
-
-        if (user) {
-            await User.delete(req.params.id);
-            res.json({ message: 'User removed' });
-        } else {
-            res.status(404).json({ message: 'User not found' });
-        }
     } catch (error) {
         res.status(500).json({ message: error.message });
     }
@@ -120,6 +85,41 @@ router.put('/wishlist', protect, async (req, res) => {
 
             await db.update(req.user._id, user);
             res.json(user.wishlist);
+        } else {
+            res.status(404).json({ message: 'User not found' });
+        }
+    } catch (error) {
+        res.status(500).json({ message: error.message });
+    }
+});
+
+// @desc    Get user by ID
+// @route   GET /api/users/:id
+// @access  Private/Admin
+router.get('/:id', protect, admin, async (req, res) => {
+    try {
+        const user = await User.findById(req.params.id);
+        if (user) {
+            const { password, ...userWithoutPassword } = user;
+            res.json(userWithoutPassword);
+        } else {
+            res.status(404).json({ message: 'User not found' });
+        }
+    } catch (error) {
+        res.status(500).json({ message: error.message });
+    }
+});
+
+// @desc    Delete user
+// @route   DELETE /api/users/:id
+// @access  Private/Admin
+router.delete('/:id', protect, admin, async (req, res) => {
+    try {
+        const user = await User.findById(req.params.id);
+
+        if (user) {
+            await User.delete(req.params.id);
+            res.json({ message: 'User removed' });
         } else {
             res.status(404).json({ message: 'User not found' });
         }

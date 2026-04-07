@@ -20,5 +20,21 @@
     "loyaltyPoints": 882,
     "createdAt": "2026-02-03T11:10:53.016Z",
     "updatedAt": "2026-02-03T11:12:33.001Z"
+  },
+  {
+    "_id": "4aa91879-fdda-4ce2-9bdb-5f96128894fc",
+    "name": "Tirth",
+    "email": "tirth1111@gmail.com",
+    "password": "dc80c1cfbf85e89f1d9d6bbee0a45557:4ea6940e7de156bc6de93cbcac1e10de",
+    "role": "guest",
+    "walletBalance": 3424,
+    "wishlist": [
+      "e7520be9-bba0-4f9a-adcc-21dc0f5db50a",
+      "d12276bd-f8fe-4ed3-9526-ac81ad912554",
+      "5b3194de-dd31-4ec1-b945-a7f1d29a3fd0"
+    ],
+    "loyaltyPoints": 656,
+    "createdAt": "2026-04-07T04:47:11.760Z",
+    "updatedAt": "2026-04-07T06:33:00.035Z"
   }
 ]

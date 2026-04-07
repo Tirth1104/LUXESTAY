@@ -370,5 +370,41 @@
     "paymentStatus": "Paid",
     "createdAt": "2026-02-03T11:12:32.973Z",
     "updatedAt": "2026-02-03T11:12:32.973Z"
+  },
+  {
+    "_id": "dd4578dc-2290-4d0d-ac1e-cf8c38c09721",
+    "user": "4aa91879-fdda-4ce2-9bdb-5f96128894fc",
+    "room": "d12276bd-f8fe-4ed3-9526-ac81ad912554",
+    "checkInDate": "2026-05-01",
+    "checkOutDate": "2026-05-09",
+    "totalPrice": 3272,
+    "status": "Confirmed",
+    "paymentStatus": "Paid",
+    "createdAt": "2026-04-07T05:34:18.231Z",
+    "updatedAt": "2026-04-07T05:34:18.231Z"
+  },
+  {
+    "_id": "e088edee-4d9d-496b-9706-9d1575dad6e9",
+    "user": "4aa91879-fdda-4ce2-9bdb-5f96128894fc",
+    "room": "5b3194de-dd31-4ec1-b945-a7f1d29a3fd0",
+    "checkInDate": "2026-04-07",
+    "checkOutDate": "2026-04-15",
+    "totalPrice": 2008,
+    "status": "Confirmed",
+    "paymentStatus": "Paid",
+    "createdAt": "2026-04-07T06:07:56.126Z",
+    "updatedAt": "2026-04-07T06:07:56.126Z"
+  },
+  {
+    "_id": "04729afa-14aa-4f79-a366-eb766bc74217",
+    "user": "4aa91879-fdda-4ce2-9bdb-5f96128894fc",
+    "room": "342f27a6-75d3-40da-adcb-099e946808ce",
+    "checkInDate": "2026-04-09",
+    "checkOutDate": "2026-04-17",
+    "totalPrice": 1296,
+    "status": "Confirmed",
+    "paymentStatus": "Paid",
+    "createdAt": "2026-04-07T06:32:59.989Z",
+    "updatedAt": "2026-04-07T06:32:59.989Z"
   }
 ]
